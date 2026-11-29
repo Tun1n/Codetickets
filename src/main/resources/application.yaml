@@ -9,6 +9,8 @@ spring:
     password: ${SPRING_DATASOURCE_PASSWORD}
 
   batch:
+    job:
+      enabled: false
     jdbc:
       initialize-schema: always # Cria tabelas de metadados do Spring batch ao rodar a aplicação para realizar
                                 # Métricas das JOBS, histórico, estado de execução...
