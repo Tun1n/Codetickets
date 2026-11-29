@@ -28,5 +28,6 @@ public class Importacao {
     private String tipoIngresso;
     private Double valorIngresso;
     private LocalDateTime horaImportacao;
+    private Double taxaAdm;
 
 }
